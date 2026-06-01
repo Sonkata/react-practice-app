@@ -1,16 +1,60 @@
-# React + Vite
+# React First App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beginner React practice project built with Vite.  
+The project was created to practice React fundamentals such as components, props, state, forms, filters, conditional rendering and useEffect.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live Website](https://sonkata.github.io/react-practice-app/)
 
-## React Compiler
+## About the Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React Practice App is a learning project focused on understanding the basic building blocks of React.
 
-## Expanding the ESLint configuration
+The goal of this project was not to create a full production website, but to practice important React concepts in one place.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+It includes reusable components, profile cards, a counter, a controlled form, filter buttons and a reusable card component using `props.children`.
+
+## Features
+
+- React/Vite setup
+- Reusable components
+- Profile cards
+- Counter component
+- Increase and reset buttons
+- Conditional rendering
+- Warning message after multiple clicks
+- Controlled input
+- Form submit handling
+- Form validation message
+- Filter buttons
+- Filtered profile list
+- Reusable Card component
+- `props.children`
+- `useState`
+- `useEffect`
+- Browser tab title update based on counter
+- GitHub Pages deployment
+
+## Technologies Used
+
+- React
+- Vite
+- JavaScript
+- CSS
+- Git
+- GitHub
+- GitHub Pages
+
+## Project Structure
+
+```text
+src/
+├── App.jsx
+├── App.css
+├── Counter.jsx
+├── NameForm.jsx
+├── FilterButtons.jsx
+├── ProfileList.jsx
+├── ProfileCard.jsx
+└── Card.jsx
